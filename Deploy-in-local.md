@@ -27,3 +27,13 @@ git clone https://github.com/lilstudysv/loginAngularAPP.git
 npm install --save-dev @angular-devkit/build-angular
 
 4º step: Execute again  --> ng serve and the application will be running in --> http://localhost:4200/
+
+--------------------------------------------------------------------------------------------------------------------------
+*****                                                                                                                *****
+--------------------------------------------------------------------------------------------------------------------------
+
+### **Versions current istalled**
+
+node --> 11.8.0
+npm --> 6.5.0
+angular cli --> 7.2.2 
