@@ -18,12 +18,12 @@
 
 **### Steps:**
 
-1º Step --> Clone the repository of remote
+1º step: Clone the repository of remote
 git clone https://github.com/lilstudysv/loginAngularAPP.git
 
-2º Open the project with visual studio code
+2º step: Open the project with visual studio code
 
-3º Step. Excute--> ng serve, if mistake ->"Could not find module "@angular-devkit/build-angular"  appear, execute this command:
+3º step: Excute--> ng serve, if mistake ->"Could not find module "@angular-devkit/build-angular"  appear, execute this command:
 npm install --save-dev @angular-devkit/build-angular
 
-4º Execute again  --> ng serve and the application will be running in --> http://localhost:4200/
+4º step: Execute again  --> ng serve and the application will be running in --> http://localhost:4200/
