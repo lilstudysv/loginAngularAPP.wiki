@@ -18,7 +18,7 @@
 
 ### **Steps:**
 
-1º step: Clone the repository of remote
+1º step: Clone the repository of remote with this command:
 git clone https://github.com/lilstudysv/loginAngularAPP.git
 
 2º step: Open the project with visual studio code
