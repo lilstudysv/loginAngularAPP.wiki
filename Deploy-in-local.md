@@ -1,4 +1,4 @@
-**###  ¿What do you need been installed for running the proyect?**
+### ** ¿What do you need been installed for running the proyect?**
 
 1.- Install node and npm
  https://nodejs.org/en/downl2.-oad/
@@ -16,7 +16,7 @@
 *****                                                                                                                *****
 --------------------------------------------------------------------------------------------------------------------------
 
-**### Steps:**
+### **Steps:**
 
 1º step: Clone the repository of remote
 git clone https://github.com/lilstudysv/loginAngularAPP.git
@@ -38,4 +38,4 @@ node --> 11.8.0
 
 npm --> 6.5.0
 
-angular cli --> 7.2.2 
+angular cli --> 7.2.3 
