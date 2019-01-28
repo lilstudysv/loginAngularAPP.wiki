@@ -1,4 +1,4 @@
-### ** ¿What do you need been installed for running the proyect?**
+**###  ¿What do you need been installed for running the proyect?**
 
 1.- Install node and npm
 
