@@ -35,5 +35,7 @@ npm install --save-dev @angular-devkit/build-angular
 ### **Versions current istalled**
 
 node --> 11.8.0
+
 npm --> 6.5.0
+
 angular cli --> 7.2.2 
