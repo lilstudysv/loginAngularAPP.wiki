@@ -1,5 +1,7 @@
 
+1º Clone repository --> git clone https://github.com/lilstudysv/prueba.git
 
+2º Create branch --> git branch 20190204_Auth
 
 
 
