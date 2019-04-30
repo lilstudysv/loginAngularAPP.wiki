@@ -28,3 +28,13 @@ kind: GET
 params:
 
 Funcionality:Obtiene todas las tareas
+
+
+## getAllTask
+url: /tasks
+
+kind: GET
+
+params:
+
+Funcionality:Obtiene todas las tareas
