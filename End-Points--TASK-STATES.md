@@ -12,6 +12,7 @@ kind: POST
 params: {id} --> El id de la tarea que se va a solicitar
 
 Funcionality: 
+
       Solicitar una tarea que se quiere resolver. 
          1. Si devuelve 200 OK la tarea ha sido solicitada. Y estas pendiente de ser aceptado.
 
