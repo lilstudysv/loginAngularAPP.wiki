@@ -19,7 +19,7 @@ url: /tasks/{idTask}
 
 kind: GET
 
-params: PASARLE LOS FILTROS
+params: {idTask} --> Id de la tarea
 
 Funcionality:
 
@@ -34,7 +34,7 @@ url:
 
 kind: POST
 
-params: Task()
+params: Task
 
 Funcionality: 
 
