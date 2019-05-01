@@ -2,6 +2,13 @@
 
 1 Request--> 2 InProgress --> 3 Finalice --> 4 Reclamation
 
+Cuando un usuario crea una tarea se pone en estado -->  "Request". <br />
+El resto de usuario pueden empezar a solicitar resolver la tarea. <br />
+El usuario creador empieza a confirmar quien puede resolver la tarea. <br />
+De los aceptados el primero en empezar a resolverla se la "queda". <br />
+Tendra 30sec-1min para cancelar, en ese momento se realiza el cobro. <br />
+Luego tendra ¿1 día? para resovler la tarea si no lo logra sera penalizado. <br />
+Una vez acabada la tarea, 2 días de periodo de reclamación. Si no llega el dinero se entrega al que resolvió la tarea.
 
 ## requestForTask
 
