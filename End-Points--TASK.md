@@ -1,12 +1,3 @@
-## updateTask
-url: 
-
-kind: POST
-
-params: Task()
-
-Funcionality: Si la id existe en base de datos --> Actualiza la tarea
-              Si la id es nula o no existe --> Crea una nueva tarea
 
 
 
@@ -16,7 +7,7 @@ url: /tasks
 
 kind: GET
 
-params:
+params: PASARLE LOS FILTROS
 
 Funcionality:
 
@@ -25,4 +16,13 @@ Funcionality:
        2. Obtener solo las tareas en estado "REQUEST"
        3. Ver como realizar los filtros.
 
+## createTask / updateTask 
+url: 
+
+kind: POST
+
+params: Task()
+
+Funcionality: Si la id existe en base de datos --> Actualiza la tarea
+              Si la id es nula o no existe --> Crea una nueva tarea
 
