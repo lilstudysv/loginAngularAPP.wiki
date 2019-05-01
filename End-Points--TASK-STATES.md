@@ -1,6 +1,6 @@
 # Diagrama de estados
 
-1 Request--> 2 InProgress --> 3 Finalice --> 4 Reclamation
+1 Request--> 2.Assigned --> 3 InProgress --> 4 Finalice --> 5 Reclamation
 
 
 ## requestForTask
@@ -31,13 +31,14 @@ params: {idTask} --> El id de la tarea que se va a solicitar.<br />
         {idUsuario} --> El id del usuario elegido para resolver la tarea.
 
 Funcionality: 
-      Solicitar una tarea que se quiere resolver. 
-         1. Si devuelve 200 OK la tarea ha sido solicitada. Y estas pendiente de ser aceptado.
+      Se elige que usuario quiere que resuelva la tarea.
+         1. Si devuelve 200 OK la tarea ha sido asignada correctamente.
 
       No te deja solicitar una tarea cuando
-         1. No existe la tarea
-         2. Estado incorrecto de la tarea
+         1. No existe la tarea.
+         2. Estado incorrecto de la tarea.
          3. No estas logueado, ni has validado email, ni teléfono.
+
 
 
 
