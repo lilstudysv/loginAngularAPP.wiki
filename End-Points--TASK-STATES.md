@@ -62,7 +62,7 @@ Funcionality:
      
      El usuario seleccionado empieza a resolver la tarea.
          1. Si devuelve 200 OK la tarea ha sido puesta en progreso correctamente.
-         2. Cambia la tarea ha estado "Finalice". 
+         2. Cambia la tarea a estado "InProgress". 
 
       No te deja empezar una tarea cuando
          1. No existe la tarea.
@@ -88,7 +88,7 @@ Funcionality:
      
      El usuario seleccionado empieza a resolver la tarea.
          1. Si devuelve 200 OK la tarea ha sido puesta en progreso correctamente.
-         2. Cambia la tarea ha estado "InProgress". 
+         2. Cambia la tarea aestado "Finalice". 
 
       No te deja empezar una tarea cuando
          1. No existe la tarea.
@@ -96,7 +96,7 @@ Funcionality:
          3. No estas logueado, ni has validado email, ni teléfono.
          4. Contenido insuficiente.
 
-     El usuario que empieza la tarea tendrá un minuto para cancelar la tarea. 
+
 
 
 
