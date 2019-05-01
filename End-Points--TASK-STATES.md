@@ -31,8 +31,10 @@ params: {idTask} --> El id de la tarea que se va a solicitar.<br />
         {idUsuario} --> El id del usuario elegido para resolver la tarea.
 
 Funcionality: 
+     
       Se elige que usuario quiere que resuelva la tarea.
          1. Si devuelve 200 OK la tarea ha sido asignada correctamente.
+         2. Cambia la tarea ha estado "Assigned". 
 
       No te deja solicitar una tarea cuando
          1. No existe la tarea.
