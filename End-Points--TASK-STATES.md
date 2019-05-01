@@ -88,7 +88,7 @@ Funcionality:
      
      El usuario seleccionado empieza a resolver la tarea.
          1. Si devuelve 200 OK la tarea ha sido puesta en progreso correctamente.
-         2. Cambia la tarea aestado "Finalice". 
+         2. Cambia la tarea a estado "Finalice". 
 
       No te deja empezar una tarea cuando
          1. No existe la tarea.
