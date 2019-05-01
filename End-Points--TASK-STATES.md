@@ -68,7 +68,7 @@ Funcionality:
          1. No existe la tarea.
          2. Estado incorrecto de la tarea.
          3. No estas logueado, ni has validado email, ni teléfono.
-         4. Contenido insuficiente.
+         4. No tiene dinero el usuario pagador --> ¿La tarea rechazada y penalización?
 
      El usuario que empieza la tarea tendrá un minuto para cancelar la tarea. 
 
@@ -94,7 +94,7 @@ Funcionality:
          1. No existe la tarea.
          2. Estado incorrecto de la tarea.
          3. No estas logueado, ni has validado email, ni teléfono.
-         4. No tiene dinero el usuario pagador.
+         4. Contenido insuficiente.
 
      El usuario que empieza la tarea tendrá un minuto para cancelar la tarea. 
 
