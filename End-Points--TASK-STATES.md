@@ -1,6 +1,6 @@
 # Diagrama de estados
 
-1 Request--> 2.Assigned --> 3 InProgress --> 4 Finalice --> 5 Reclamation
+1 Request--> 2 InProgress --> 3 Finalice --> 4 Reclamation
 
 
 ## requestForTask
@@ -35,8 +35,7 @@ Funcionality:
      
       Se elige que usuario quiere que resuelva la tarea.
          1. Si devuelve 200 OK la tarea ha sido asignada correctamente.
-         2. Cambia la tarea ha estado "Assigned". 
-         3. NOTA: Se puede asignar la tarea a todos los usuarios que quieras, el que empiece a resolverla antes se la queda.
+         2. NOTA: Se puede asignar la tarea a todos los usuarios que quieras, el que empiece a resolverla antes se la queda.
 
       No te deja solicitar una tarea cuando
          1. No existe la tarea.
@@ -55,13 +54,13 @@ Funcionality:
      
      El usuario seleccionado empieza a resolver la tarea.
          1. Si devuelve 200 OK la tarea ha sido puesta en progreso correctamente.
-         2. Cambia la tarea ha estado "InProgress". 
+         2. Cambia la tarea ha estado "Finalice". 
 
       No te deja empezar una tarea cuando
          1. No existe la tarea.
          2. Estado incorrecto de la tarea.
          3. No estas logueado, ni has validado email, ni teléfono.
-         4. No tiene dinero el usuario pagador.
+         4. Contenido insuficiente.
 
      El usuario que empieza la tarea tendrá un minuto para cancelar la tarea. 
 
