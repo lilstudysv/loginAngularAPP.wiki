@@ -19,6 +19,7 @@ kind: GET
 params:
 
 Funcionality:
+
     Obtiene todas las tareas
        1. No hace falta estar logueado.
        2. Obtener solo las tareas en estado "REQUEST"
