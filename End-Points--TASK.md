@@ -1,4 +1,4 @@
-## getAllTask
+## getAll
 url: /tasks
 
 kind: GET
@@ -14,7 +14,7 @@ Funcionality:
 
 Returns: List<Task>
   
-## getTask
+## get
 url: /tasks/{idTask}
 
 kind: GET
