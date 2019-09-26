@@ -27,7 +27,7 @@ Funcionality:
        1. No hace falta estar logueado.
        2. Obtener solo la tarea si esta en estado "REQUEST"
 
-Returns: Task
+Return: Task
 
 ## create 
 url: 
@@ -54,4 +54,4 @@ Funcionality:
 
        200 OK  --> update the task
 
-Returns: Task
+Return: Task
