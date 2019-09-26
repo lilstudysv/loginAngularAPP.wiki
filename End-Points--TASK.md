@@ -46,7 +46,7 @@ Return: The Task create
 ## update 
 url: 
 
-kind: POST
+kind: PUT
 
 params: Task
 
