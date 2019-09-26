@@ -43,7 +43,7 @@ Funcionality:
 
 Return: The Task create
 
-## updateTask 
+## update 
 url: 
 
 kind: POST
