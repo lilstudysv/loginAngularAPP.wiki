@@ -38,9 +38,20 @@ params: Task
 
 Funcionality: 
 
-      Si devuelve 200 OK  
-            1. Si la id de la tarea existe en base de datos --> Actualiza la tarea
-            2. Si la id es nula o no existe --> Crea una nueva tarea
+      200 OK  --> Create new Task
+
+
+Return: The Task create
+
+## updateTask 
+url: 
+
+kind: POST
+
+params: Task
+
+Funcionality: 
+
+       200 OK  --> update the task
 
 Returns: Task
-
