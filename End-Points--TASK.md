@@ -29,7 +29,7 @@ Funcionality:
 
 Returns: Task
 
-## createTask / updateTask 
+## create 
 url: 
 
 kind: POST
