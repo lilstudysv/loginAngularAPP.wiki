@@ -39,7 +39,7 @@ params: Task
 Funcionality: 
 
       200 OK  --> Create new Task
-
+      406 Not Acceptable --> When validation is not rigth
 
 Return: The Task create
 
