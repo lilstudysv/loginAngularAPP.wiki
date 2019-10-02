@@ -44,7 +44,7 @@ Funcionality:
 Return: The Task create
 
 ## update 
-url: 
+url: /tasks
 
 kind: PUT
 
@@ -52,6 +52,21 @@ params: Task
 
 Funcionality: 
 
-       200 OK  --> update the task
+       200 OK  --> Update the task
+       406 Not Acceptable --> When validation is not rigth
+
+Return: Task
+
+## update 
+url: /delete
+
+kind: DELETE
+
+params: Task
+
+Funcionality: 
+
+       200 OK  --> Delete the task
+       406 Not Acceptable --> When validation is not rigth
 
 Return: Task
