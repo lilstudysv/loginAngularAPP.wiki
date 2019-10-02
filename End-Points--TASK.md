@@ -69,4 +69,4 @@ Funcionality:
        200 OK  --> Delete the task
        406 Not Acceptable --> When validation is not rigth
 
-Return: Task
+Return: 
