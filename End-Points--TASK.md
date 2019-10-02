@@ -30,7 +30,7 @@ Funcionality:
 Return: Task
 
 ## create 
-url: 
+url: /tasks
 
 kind: POST
 
