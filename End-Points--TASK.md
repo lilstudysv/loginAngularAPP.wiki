@@ -19,7 +19,7 @@ url: /tasks/{idTask}
 
 kind: GET
 
-params: {idTask} --> Id de la tarea
+params: {idTask} --> task id
 
 Funcionality:
 
