@@ -57,7 +57,7 @@ Funcionality:
 
 Return: Task
 
-## update 
+## delete
 url: /delete
 
 kind: DELETE
