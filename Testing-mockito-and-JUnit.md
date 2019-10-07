@@ -6,4 +6,4 @@ The structure of proyect wil be the same that the project.
 
 ----------------------
 
-For test End-to-end: (When you testing a complete flow) --> Cucumber
+For test End-to-end: (When you testing a complete flow) --> Cucumber, Karate
