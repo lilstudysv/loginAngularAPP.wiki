@@ -7,3 +7,19 @@ The structure of proyect wil be the same that the project.
 ----------------------
 
 For test End-to-end: (When you testing a complete flow) --> Cucumber, Karate
+
+
+-----------------------------
+
+Good practises
+
+Example:
+
+Si tienes metodo A y metodo B; B llama A. Poner los test en B para probar A, para asi en caso de que cambie A, te enteres de que estas afectando B.
+
+
+
+
+
+
+
